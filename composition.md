@@ -8,8 +8,8 @@
     - [ ] format: raw
     - [ ] format: tdd
     - In all combinations with:
-    - [ ] body: application/json
-    - [ ] body: application/xml
+    - [ ] body: application/json ([X] flat, [ ] structured, [ ] raw, [ ] tdd)
+    - [ ] body: application/xml ([ ] flat, [ ] structured, [ ] raw, [ ] tdd)
   - [ ] /compositon/contribution ([ ] all status codes)
   - [ ] /compositon/convert/json ([ ] all status codes)
     - [ ] format: flat
@@ -28,8 +28,8 @@
     - [ ] format: raw
     - [ ] format: tdd
     - In all combinations with:
-    - [ ] body: application/json
-    - [ ] body: application/xml
+    - [ ] body: application/json ([ ] flat, [ ] structured, [ ] raw, [ ] tdd)
+    - [ ] body: application/xml ([ ] flat, [ ] structured, [ ] raw, [ ] tdd)
   - [ ] /compositon/getByUids ([ ] all status codes)
     - [ ] format: flat
     - [ ] format: structured
@@ -45,13 +45,16 @@
     - [ ] format: structured
     - [X] format: raw
     - [X] format: tdd
+    - In all combinations with:
+    - [ ] body: application/json ([ ] flat, [ ] structured, [X] raw, [ ] tdd)
+    - [ ] body: application/xml ([ ] flat, [ ] structured, [ ] raw, [X] tdd)
   - [ ] /compositon/{uid}/signature ([ ] all status codes)
   - [ ] /compositon/soa/{uid} ([ ] all status codes)
 
 ### DELETE
 
 - [ ] DELETE (2 times) ([ ] all status codes)
-  - [ ] /compositon/{uid} ([ ] all status codes)
+  - [X] /compositon/{uid} ([ ] all status codes)
   - [ ] /compositon/{uid}/signature ([ ] all status codes)
 
 ### PUT 
@@ -63,8 +66,8 @@
     - [ ] format: raw
     - [ ] format: tdd
     - In all combinations with:
-    - [ ] body: application/json
-    - [ ] body: application/xml
+    - [ ] body: application/json ([ ] flat, [ ] structured, [ ] raw, [ ] tdd)
+    - [ ] body: application/xml ([ ] flat, [ ] structured, [ ] raw, [ ] tdd)
   - [ ] /compositon/{uid}/signature ([ ] all status codes)
     - [ ] body: application/json
     - [ ] body: application/xml
