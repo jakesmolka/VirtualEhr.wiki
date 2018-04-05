@@ -2,7 +2,7 @@
 ## Ehrscape API
 https://www.ehrscape.com/api-explorer.html
 ### Paths
-- [/composition](https://github.com/jakesmolka/VirtualEhr/wiki/-composition)
+- [/composition](https://github.com/jakesmolka/VirtualEhr/wiki/composition)
 - /query - TODO
 - /ehr - TODO
 - /template - TODO
