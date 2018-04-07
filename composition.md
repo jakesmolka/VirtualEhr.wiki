@@ -16,22 +16,22 @@
     - [ ] format: structured
     - [ ] format: raw
   - [ ] /composition/convert/tdd ([ ] all status codes)
-    - [ ] format: flat
+    - [X] format: flat
     - [ ] format: structured
     - [ ] format: raw
   - [ ] /composition/generated ([ ] all status codes)
     - [ ] body: application/json
     - [ ] body: application/xml
   - [ ] /composition/getByAql ([ ] all status codes)
-    - [ ] format: flat
+    - [X] format: flat
     - [ ] format: structured
     - [ ] format: raw
     - [ ] format: tdd
     - In all combinations with:
-    - [ ] body: application/json ([ ] flat, [ ] structured, [ ] raw, [ ] tdd)
+    - [ ] body: application/json ([X] flat, [ ] structured, [ ] raw, [ ] tdd)
     - [ ] body: application/xml ([ ] flat, [ ] structured, [ ] raw, [ ] tdd)
   - [ ] /composition/getByUids ([ ] all status codes)
-    - [ ] format: flat
+    - [X] format: flat
     - [ ] format: structured
     - [ ] format: raw
     - [ ] format: tdd
