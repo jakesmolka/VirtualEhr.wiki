@@ -61,12 +61,12 @@
 
 - [ ] PUT (3 times) ([ ] all status codes)
   - [ ] /composition/{uid} ([ ] all status codes)
-    - [ ] format: flat
+    - [X] format: flat
     - [ ] format: structured
     - [ ] format: raw
     - [ ] format: tdd
     - In all combinations with:
-    - [ ] body: application/json ([ ] flat, [ ] structured, [ ] raw, [ ] tdd)
+    - [ ] body: application/json ([X] flat, [ ] structured, [ ] raw, [ ] tdd)
     - [ ] body: application/xml ([ ] flat, [ ] structured, [ ] raw, [ ] tdd)
   - [ ] /composition/{uid}/signature ([ ] all status codes)
     - [ ] body: application/json
