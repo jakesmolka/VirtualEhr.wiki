@@ -4,7 +4,7 @@ https://www.ehrscape.com/api-explorer.html
 ### Paths
 - [/composition](https://github.com/jakesmolka/VirtualEhr/wiki/composition)
 - /query - TODO
-- /ehr - TODO
+- [/ehr](https://github.com/jakesmolka/VirtualEhr/wiki/ehr)
 - /template - TODO
 - /session - TODO
 - /form - TODO
