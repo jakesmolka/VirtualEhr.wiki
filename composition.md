@@ -74,3 +74,7 @@
     - [X] body: text/plain
     - [ ] body: text/xml
   - [ ] /composition/soa/{uid} ([ ] all status codes)
+
+### To Do
+- raw test data for /generated
+- understand and provide test calls (e.g. in Postman) for /soa
