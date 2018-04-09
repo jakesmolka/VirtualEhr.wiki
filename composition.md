@@ -1,7 +1,7 @@
 ## /composition
 ### POST
 
-- [ ] POST (8 times) ([ ] all status codes)
+- [ ] POST ([ ] all status codes)
   - [ ] /composition ([ ] all status codes)
     - [X] format: flat
     - [ ] format: structured
@@ -39,7 +39,7 @@
 
 ### GET
 
-- [ ] GET (3 times) ([ ] all status codes)
+- [ ] GET ([ ] all status codes)
   - [ ] /composition/{uid} ([ ] all status codes)
     - [ ] format: flat
     - [ ] format: structured
@@ -48,18 +48,18 @@
     - In all combinations with:
     - [ ] body: application/json ([ ] flat, [ ] structured, [X] raw, [ ] tdd)
     - [ ] body: application/xml ([ ] flat, [ ] structured, [ ] raw, [X] tdd)
-  - [ ] /composition/{uid}/signature ([ ] all status codes)
+  - [X] /composition/{uid}/signature ([ ] all status codes)
   - [ ] /composition/soa/{uid} ([ ] all status codes)
 
 ### DELETE
 
-- [ ] DELETE (2 times) ([ ] all status codes)
+- [ ] DELETE ([ ] all status codes)
   - [X] /composition/{uid} ([ ] all status codes)
-  - [ ] /composition/{uid}/signature ([ ] all status codes)
+  - [X] /composition/{uid}/signature ([ ] all status codes)
 
 ### PUT 
 
-- [ ] PUT (3 times) ([ ] all status codes)
+- [ ] PUT ([ ] all status codes)
   - [ ] /composition/{uid} ([ ] all status codes)
     - [X] format: flat
     - [ ] format: structured
@@ -71,6 +71,6 @@
   - [ ] /composition/{uid}/signature ([ ] all status codes)
     - [ ] body: application/json
     - [ ] body: application/xml
-    - [ ] body: text/plain
+    - [X] body: text/plain
     - [ ] body: text/xml
   - [ ] /composition/soa/{uid} ([ ] all status codes)
