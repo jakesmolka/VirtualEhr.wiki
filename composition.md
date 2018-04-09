@@ -12,7 +12,7 @@
     - [ ] body: application/xml ([ ] flat, [ ] structured, [ ] raw, [ ] tdd)
   - [ ] /composition/contribution ([ ] all status codes)
   - [ ] /composition/convert/json ([ ] all status codes)
-    - [ ] format: flat
+    - [X] format: flat [**Error: wants templateId but API doesn't specify that**]
     - [ ] format: structured
     - [ ] format: raw
   - [ ] /composition/convert/tdd ([ ] all status codes)
