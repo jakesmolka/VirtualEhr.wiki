@@ -1,7 +1,11 @@
 # Test Coverage
+
+Following checklists are showing progress of implementation of general test cases regarding paths and parameters to cover the given specification. The checklists aren't indicate where the software passes the tests.
+
 ## Ehrscape API
 https://www.ehrscape.com/api-explorer.html
 ### Paths
+
 - [/composition](https://github.com/jakesmolka/VirtualEhr/wiki/composition)
 - [/query](https://github.com/jakesmolka/VirtualEhr/wiki/query)
 - [/ehr](https://github.com/jakesmolka/VirtualEhr/wiki/ehr)
