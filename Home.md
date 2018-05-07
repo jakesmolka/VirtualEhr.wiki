@@ -4,6 +4,9 @@ Following checklists are showing progress of implementation of general test case
 
 ## Ehrscape API
 https://www.ehrscape.com/api-explorer.html
+
+**TODO** get versioned specification of API to have persistent links and to be able to declare compliance with a specific version in the end.
+ 
 ### Paths
 
 - [/composition](https://github.com/jakesmolka/VirtualEhr/wiki/composition)
