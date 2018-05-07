@@ -12,7 +12,7 @@ https://www.ehrscape.com/api-explorer.html
 - [/composition](https://github.com/jakesmolka/VirtualEhr/wiki/composition)
 - [/query](https://github.com/jakesmolka/VirtualEhr/wiki/query)
 - [/ehr](https://github.com/jakesmolka/VirtualEhr/wiki/ehr)
-- /template - TODO
+- **TODO** [/template](https://github.com/jakesmolka/VirtualEhr/wiki/template)
 - /session - TODO
 - /form - TODO
 - /demographics - TODO
