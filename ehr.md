@@ -13,10 +13,6 @@
 
 ### PUT
 
-**Status: PUT seems to have different paths then API spec; Tests are missing validation and test data**
-
-(Detail: .../{ehrId}/{func} is here .../{func}/{ehrId}) 
-
 - [ ] PUT ([ ] all status codes)
   - [X] /ehr/{ehrId}/folder ([ ] all status codes)
   - [ ] /ehr/{ehrId}/status ([ ] all status codes)
@@ -25,3 +21,7 @@
   - [ ] /ehr/{ehrId}/status/other_details
     - [X] body: application/json
     - [ ] body: application/xml
+
+### To Do
+- Status: PUT seems to have different paths then API spec; Tests are missing validation and test data
+    - Detail: .../{ehrId}/{func} is here .../{func}/{ehrId}
