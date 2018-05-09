@@ -3,6 +3,9 @@
 
 - [ ] POST ([ ] all status codes)
   - [ ] /template ([ ] all status codes)
+    - [ ] body: application/json
+    - [ ] body: application/xml
+    - [ ] body: text/xml
 
 ### GET
 
@@ -10,6 +13,10 @@
   - [ ] /template ([ ] all status codes)
   - [ ] /template/{templateId} ([ ] all status codes)
   - [ ] /template/{templateId}/example ([ ] all status codes)
+    - [ ] format: flat
+    - [ ] format: structured
+    - [ ] exampleFilter: input (with [ ] flat, [ ] structured)
+    - [ ] exampleFilter: output (with [ ] flat, [ ] structured)
   - [ ] /template/{templateId}/link ([ ] all status codes)
   - [ ] /template/{templateId}/opt ([ ] all status codes)
   - [ ] /template/{templateId}/path ([ ] all status codes)
@@ -26,4 +33,4 @@
   - [ ] /template ???
 
 ### To Do
-- add types and parameters if needed
+- what is that HEAD call?
