@@ -9,10 +9,10 @@ https://www.ehrscape.com/api-explorer.html
  
 ### Paths
 
-- [/composition](https://github.com/jakesmolka/VirtualEhr/wiki/composition)
-- [/query](https://github.com/jakesmolka/VirtualEhr/wiki/query)
-- [/ehr](https://github.com/jakesmolka/VirtualEhr/wiki/ehr)
-- **TODO** [/template](https://github.com/jakesmolka/VirtualEhr/wiki/template)
+- [/composition](https://github.com/jakesmolka/VirtualEhr/wiki/ehrscape-composition)
+- [/query](https://github.com/jakesmolka/VirtualEhr/wiki/ehrscape-query)
+- [/ehr](https://github.com/jakesmolka/VirtualEhr/wiki/ehrscape-ehr)
+- [/template](https://github.com/jakesmolka/VirtualEhr/wiki/ehrscape-template)
 - /session - TODO
 - /form - TODO
 - /demographics - TODO
@@ -21,7 +21,7 @@ https://www.ehrscape.com/api-explorer.html
 - /tagging - TODO
 - /import - TODO
 - /draft - TODO
-- /folder - TODO
+- [/folder](https://github.com/jakesmolka/VirtualEhr/wiki/ehrscape-folder)
 
 
 ***
