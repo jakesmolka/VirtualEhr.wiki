@@ -17,3 +17,7 @@
   - [X] /query/csv ([ ] all status codes)
   - [ ] /query/form/{name}/{version} ([ ] all status codes)
   - [ ] /query/poll/{queryUuid} ([ ] all status codes)
+
+### To Do
+- GET /query/form/{name}/{version} has almost no info in API doc - how to handle that?
+- For GET /query/poll/{queryUuid}: manually test POST and then GET failed - redo before writing test
