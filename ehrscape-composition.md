@@ -12,7 +12,8 @@
     - [ ] body: application/xml ([ ] flat, [ ] structured, [ ] raw, [ ] tdd)
   - [ ] /composition/contribution ([ ] all status codes)
   - [ ] /composition/convert/json ([ ] all status codes)
-    - [X] format: flat [**Error: wants templateId but API doesn't specify that**]
+    - [ ] format: flat
+      - [X] tried but problem, see To Do
     - [ ] format: structured
     - [ ] format: raw
   - [ ] /composition/convert/tdd ([ ] all status codes)
@@ -76,5 +77,6 @@
   - [ ] /composition/soa/{uid} ([ ] all status codes)
 
 ### To Do
+- POST /composition/convert/json: wants templateId but API doesn't specify that
 - raw test data for /generated
 - understand and provide test calls (e.g. in Postman) for /soa
