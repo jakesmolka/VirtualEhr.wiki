@@ -1,4 +1,8 @@
 ## /composition
+### General
+
+- [X] v0.1 -> all endpoints were tried to implemented in tests with at least one case. So there's test code or documentation of problem, if one occurred (see below)
+
 ### POST
 
 - [ ] POST ([ ] all status codes)
@@ -10,7 +14,7 @@
     - In all combinations with:
     - [ ] body: application/json ([X] flat, [ ] structured, [ ] raw, [ ] tdd)
     - [ ] body: application/xml ([ ] flat, [ ] structured, [ ] raw, [ ] tdd)
-  - [ ] /composition/contribution ([ ] all status codes)
+  - [X] /composition/contribution ([ ] all status codes)
   - [ ] /composition/convert/json ([ ] all status codes)
     - [ ] format: flat
       - [X] tried but problem, see To Do
@@ -21,6 +25,7 @@
     - [ ] format: structured
     - [ ] format: raw
   - [ ] /composition/generated ([ ] all status codes)
+    - [X] tried but problem, see To Do
     - [ ] body: application/json
     - [ ] body: application/xml
   - [ ] /composition/getByAql ([ ] all status codes)
@@ -37,6 +42,7 @@
     - [ ] format: raw
     - [ ] format: tdd
   - [ ] /composition/soa ([ ] all status codes)
+    - [X] tried but problem, see To Do
 
 ### GET
 
@@ -51,6 +57,7 @@
     - [ ] body: application/xml ([ ] flat, [ ] structured, [ ] raw, [X] tdd)
   - [X] /composition/{uid}/signature ([ ] all status codes)
   - [ ] /composition/soa/{uid} ([ ] all status codes)
+    - [X] see POST /soa
 
 ### DELETE
 
@@ -75,6 +82,7 @@
     - [X] body: text/plain
     - [ ] body: text/xml
   - [ ] /composition/soa/{uid} ([ ] all status codes)
+    - [X] see POST /soa
 
 ### To Do
 - POST /composition/convert/json: wants templateId but API doesn't specify that
