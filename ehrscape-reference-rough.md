@@ -28,8 +28,7 @@ Double-checklist for test implementation (first box) and Postman collection impl
 - [ ] [X] POST /ehr
 - [ ] [X] GET /ehr
 - [ ] [X] GET /ehr/{ehrId}
-- [ ] [ ] PUT /ehr/status/{ehrId}
-    - `405 RESTEASY013042: Not allowed` ?
+- [ ] [X] PUT /ehr/status/{ehrId}
 
 ## /template
 
