@@ -2,8 +2,10 @@
 
 Following checklists are showing progress of implementation of general test cases regarding paths and parameters to cover the given specification. The checklists aren't indicate where the software passes the tests.
 
-## Ehrscape API
+## ~~EhrScape API - Explorer~~
 https://www.ehrscape.com/api-explorer.html
+
+**UPDATE:** see 'EhrScape - Reference'
 
 **TODO** get versioned specification of API to have persistent links and to be able to declare compliance with a specific version in the end.
  
@@ -23,6 +25,11 @@ https://www.ehrscape.com/api-explorer.html
 - /draft - TODO
 - [/folder](https://github.com/jakesmolka/VirtualEhr/wiki/ehrscape-folder)
 
+## EhrScape - Reference
+
+There is an [API reference](https://www.ehrscape.com/reference.html#_electronic_health_record_apis) with significant differences compared to above's [API explorer](https://www.ehrscape.com/api-explorer.html). Because EtherCIS is focusing on this reference (see this [issue](https://github.com/ethercis/ethercis/issues/124)) former tests are on halt and further development is focused on this section.
+
+- [Status of first tests for EhrScape by Reference](https://github.com/jakesmolka/VirtualEhr/wiki/ehrscape-reference-rough)
 
 ***
 
